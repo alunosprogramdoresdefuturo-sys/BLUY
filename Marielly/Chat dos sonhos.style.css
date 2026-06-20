@@ -1,0 +1,115 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('data:image/jpeg;base64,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') no-repeat center center/cover;
+  margin: 0;
+  padding: 0;
+  color: #070707;
+}
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  padding: 10px 20px;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.perfil-img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.nome {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.usuarios img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-left: 5px;
+  border: 1px solid #fffbfb;
+}
+
+.home {
+  width: 25px;
+}
+
+.chat-area {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+}
+
+.mensagem {
+  max-width: 60%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.esquerda {
+  align-self: flex-start;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.direita {
+  align-self: flex-end;
+  background-color: rgba(179, 136, 235, 0.4);
+}
+
+.imagem img {
+  width: 150px;
+  border-radius: 10px;
+  margin-bottom: 5px;
+}
+
+.hora {
+  font-size: 12px;
+  color: #020202;
+  position: absolute;
+  bottom: 5px;
+  right: 10px;
+}
+
+.chat-footer {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(6px);
+  padding: 10px 20px;
+}
+
+.input-msg {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.icone-enviar, .icone-home {
+  width: 25px;
+  margin-left: 10px;
+  cursor: pointer;
+}

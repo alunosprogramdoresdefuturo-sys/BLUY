@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Postagem do Sonho</title>
+  <link rel="stylesheet" href="postagem do sonho.style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Compartilhe Seu Sonho</h1>
+    </header>
+
+    <form class="form-sonho">
+      <label for="titulo">Título do Sonho</label>
+      <input type="text" id="titulo" name="titulo" placeholder="Digite o título do seu sonho">
+
+      <label for="descricao">Descrição do Sonho</label>
+      <textarea id="descricao" name="descricao" placeholder="Descreva seu sonho"></textarea>
+
+      <label for="categoria">Categoria do Sonho</label>
+      <select id="categoria" name="categoria">
+        <option selected disabled>Selecione uma categoria</option>
+        <option>Profissional</option>
+        <option>Pessoal</option>
+        <option>Criativo</option>
+        <option>Social</option>
+      </select>
+
+      <button type="submit">Publicar Sonho </button>
+    </form>
+
+    <img src="menina.png" alt="Menina sonhadora" class="decoracao">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

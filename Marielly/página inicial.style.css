@@ -1,0 +1,96 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #b8c6ff 0%, #f5eaff 100%);
+  color: #934ccc;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+header {
+  position: relative;
+  padding: 20px;
+}
+
+.pagina-inicial {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  color: #aeeaff;
+  font-size: 14px;
+}
+
+.titulo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: #ffd700;
+  text-shadow: 2px 2px 8px #6a00ff;
+  margin-top: 40px;
+}
+
+header {
+  background-image: url('header\ do\ site.pag.inicial.png'); /* imagem aplicada como fundo */
+  background-size: cover;              /* cobre todo o espaço */
+  background-position: center;         /* centraliza a imagem */
+  height: 400px;                       /* altura do header */
+  color: rgb(163, 219, 216);                        /* texto visível sobre a imagem */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subtitulo h2 {
+  font-size: 24px;
+  color: #56cace;
+  margin: 30px 0;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.card {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #ff9ff3;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #4c31c5;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #f368e0;
+}
+
+h3 {
+  color: black;
+}
